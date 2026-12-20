@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QQWNZ1TJ4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QQWNZ1TJ4');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PocketKru: a coach in my pocket — notes.rr2.dev</title>
+<meta name="description" content="I built a workout timer for working out at home or on the road, with a stick-figure kru that counts every round with me.">
+<meta name="date" content="2026-12-20">
+<style>
+  html { background: #fff; color: #111; }
+  body { max-width: 38rem; margin: 4rem auto; padding: 0 1.25rem;
+         font: 1rem/1.6 Georgia, 'Times New Roman', serif; }
+  h2 { font-size: 1.1rem; font-weight: normal; margin: 1.5rem 0 0.5rem; }
+  a { color: #111; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: 0.4rem; }
+  video.launch-video, .nr-content video.launch-video { display: block; width: 100%; max-width: 20rem; margin: 1.5rem auto; aspect-ratio: 9 / 16; height: auto; border: 1px solid #111; background: #111; }
+</style>
+</head>
+
+<body>
+<p>I want to start working out at home or when travelling. I wanted something that keeps time, tells me what's next and remembers what I did, so I built PocketKru. Try the 3-minute demo at <a href="https://pocketkru.rr2.dev">pocketkru.rr2.dev</a>.</p>
+
+<video class="launch-video" controls playsinline preload="metadata" poster="poster.jpg">
+  <source src="pocketkru-launch.mp4" type="video/mp4">
+</video>
+
+<h2>Why I made it</h2>
+<p>Timer apps count seconds, but they don't know my workout. I wanted one screen I can read from the floor, which tells me the next exercise and saves how it went. Kru means coach in Thai.</p>
+
+<h2>How it came together</h2>
+<p>I started with a short PRD and the visual design, then built it with Claude. I described each screen and how it should behave; Claude suggested options, I picked or pushed back, and Claude built and tested it.</p>
+
+<h2>What you can do</h2>
+<ul>
+  <li>Follow a workout round by round. Each phase has its own colour, and the kru does each exercise with you.</li>
+  <li>Take a call mid-workout. It pauses and waits until you're back.</li>
+  <li>Look back at your history, month by month, and open any workout to see each round.</li>
+</ul>
+
+<h2>Stack</h2>
+<ul>
+  <li>TypeScript and Vite, with no framework.</li>
+  <li>One Cloudflare Worker for the pages and API, with workouts in D1. Each workout saves on the phone first, then syncs.</li>
+  <li>Cookieless Google Analytics on the public pages only.</li>
+  <li>The launch video is made in code with HyperFrames, using the real app screens. Even the sound effects are generated in code.</li>
+</ul>
+<p>I used Claude Opus 5.5 for all of it.</p>
+
+<h2>Next</h2>
+<ul>
+  <li>Sending workouts to Hevy, where I track the rest of my training.</li>
+  <li>An editor for my own workout plans, inside the app.</li>
+</ul>
+
+<h2>Links</h2>
+<ul>
+  <li>Site: <a href="https://pocketkru.rr2.dev">pocketkru.rr2.dev</a></li>
+  <li>Repo: <a href="https://github.com/r-r-2/PocketKru">github.com/r-r-2/PocketKru</a></li>
+  <li>Post on X: <a href="https://x.com/rahul_r007/status/2134514669109063833">x.com/rahul_r007/status/2134514669109063833</a></li>
+  <li>Music: <a href="https://pixabay.com/music/funk-sport-workout-gym-fitness-586974/">"Sport Workout Gym Fitness" by echoes_of_lumen</a>, from Pixabay</li>
+</ul>
+</body>
+</html>
