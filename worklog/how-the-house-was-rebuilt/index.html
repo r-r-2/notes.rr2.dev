@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QQWNZ1TJ4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QQWNZ1TJ4');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the house was rebuilt — notes.rr2.dev</title>
+<meta name="description" content="Our ancestral house no longer exists. This is how it came back, in 3D, from an old phone video.">
+<meta name="date" content="2026-12-24">
+<style>
+  .film.film { display: block; width: min(100%, 380px); height: auto; border-radius: 6px; background: #000; }
+</style>
+</head>
+<body>
+<p><strong>TL;DR:</strong> Our ancestral house was demolished. I rebuilt it in 3D from an old phone video, some photos and what I remembered.</p>
+<p><a href="/unlisted/how-the-house-was-rebuilt/"><strong>Scroll through how it came together</strong></a></p>
+
+<h2>How it came together</h2>
+<ul>
+  <li>I filmed it on my phone before we moved out. My iPhone 13 mini had no LiDAR sensor, so there was no scan.</li>
+  <li>Claude took 814 pictures from the video and looked for the same spots in each. White walls, blur and curtains broke the walk into 17 pieces. The best one had 24,739 dots. About half of them are drawn on the scroll page.</li>
+  <li>There were no measurements, so an average door gave the size. Sizes are within about 10%.</li>
+  <li>The first version I could walk through was ready in less than two hours. Furniture, corrections and details took longer.</li>
+</ul>
+
+<h2>What I corrected</h2>
+<ul>
+  <li>Shutters that were really wall cupboards, ceilings that should have been flat, and sofas that looked like balloons.</li>
+  <li>The fridge, the writing desk and the ladder were in the wrong places.</li>
+</ul>
+
+<h2>What works</h2>
+<ul>
+  <li>Doors, lights, the gate, the fan, the stove, the sewing machine, the ural and the aattukallu.</li>
+</ul>
+
+<h2>Stack</h2>
+<ul>
+  <li>Three.js with no build step, on Cloudflare. The site is private, for family.</li>
+  <li>pycolmap for the camera tracking.</li>
+  <li>The film was made in HyperFrames, with music and sounds generated in code.</li>
+  <li>I used Claude Opus 5.6. I’d tried a month earlier with Opus 5.5, but it struggled.</li>
+</ul>
+
+<h2>The film</h2>
+<video class="film" controls playsinline preload="metadata" poster="poster.jpg" aria-label="The film, 1 minute 34 seconds">
+    <source src="film.mp4" type="video/mp4">
+</video>
+
+<h2>Next</h2>
+<ul>
+  <li>The other half of the kitchen, once I find a photo.</li>
+</ul>
+
+<h2>Earlier</h2>
+<ul>
+  <li><a href="/worklog/rooms-ive-lived-in/">Rooms I’ve lived in</a>, where I said I’d do this next.</li>
+  <li><a href="/worklog/rooms-the-view-outside/">Rooms: the view outside</a></li>
+</ul>
+</body>
+</html>
