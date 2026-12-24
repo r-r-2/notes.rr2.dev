@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QQWNZ1TJ4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QQWNZ1TJ4');
+</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
+<title>How the house was rebuilt</title>
+<meta name="description" content="Our ancestral house no longer exists. This is how it came back, in 3D, from an old phone video.">
+<style>
+@font-face{font-family:Fraunces;src:url(f/fraunces.woff2) format("woff2");font-weight:500 600;font-display:swap}
+@font-face{font-family:Caveat;src:url(f/caveat.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Instrument;src:url(f/instrument-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Instrument;src:url(f/instrument-sans-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--paper:#f3f4f6;--card:#fff;--ink:#1f2329;--text:#2c3038;--muted:#5d636d;--line:#e2e5ea;--rasp:#a8325e;--rasp-soft:#f8e5ed;--slate:#3a5a80;--slate-soft:#e2edf6;--night:#08090b;--serif:Fraunces,"Iowan Old Style",Palatino,Georgia,serif;--sans:Instrument,-apple-system,"Segoe UI",sans-serif;--hand:Caveat,"Segoe Print",cursive;--pad:clamp(22px,6vw,96px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#1d1e20;--card:#2e2e33;--ink:#e6e6e7;--text:#cfcfd1;--muted:#a3a4a6;--line:#3a3b3f;--rasp:#ec8db1;--rasp-soft:#3a1f2b;--slate:#93b4da;--slate-soft:#1c2b38;color-scheme:dark}}
+:root[data-theme=dark]{--paper:#1d1e20;--card:#2e2e33;--ink:#e6e6e7;--text:#cfcfd1;--muted:#a3a4a6;--line:#3a3b3f;--rasp:#ec8db1;--rasp-soft:#3a1f2b;--slate:#93b4da;--slate-soft:#1c2b38;color-scheme:dark}
+*{box-sizing:border-box}html{background:var(--paper);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font:400 19px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,figure,ul{margin:0}h1,h2,h3{color:var(--ink);font-family:var(--serif);font-weight:600;letter-spacing:-.022em;text-wrap:balance}
+h1{font-size:clamp(46px,8.2vw,116px);line-height:1.02}h2{font-size:clamp(40px,6.2vw,86px);line-height:1.05}
+.lead{color:var(--muted);font-size:clamp(20px,1.9vw,27px);line-height:1.42;text-wrap:pretty}img{display:block;max-width:100%}
+a{color:inherit}:focus-visible{outline:3px solid var(--rasp);outline-offset:3px;border-radius:6px}
+.scene{position:relative}.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}.fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dark{background:var(--night);color:#d7d9dd}.dark h2,.dark h3{color:#fff}.dark .lead{color:#c3c7ce}
+.say{position:absolute;left:var(--pad);right:var(--pad)}.js .say.move{opacity:0}
+/* skip to the notes */
+#skip{position:fixed;z-index:30;top:max(16px,env(safe-area-inset-top));right:16px;padding:11px 18px;border-radius:99px;background:rgba(255,255,255,.86);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);color:#1f2329;font:600 16px/1.2 var(--sans);text-decoration:none;box-shadow:0 1px 2px #1f23291a,0 6px 20px #1f23291f;transition:opacity .3s,visibility .3s}
+#skip.off{opacity:0;visibility:hidden}
+/* 1 the opening: the picture grows until it is all there is */
+#open{height:260vh}#open .pin{background:var(--paper)}#open .t{position:absolute;left:var(--pad);right:var(--pad);top:clamp(84px,13svh,140px);text-align:center;z-index:1}#open .t .lead{margin-top:.8em}
+#frame{position:absolute;inset:0;overflow:hidden;box-shadow:0 30px 90px #1f232940;z-index:2}.js #frame{clip-path:inset(var(--t,56%) var(--s,16%) 0 var(--s,16%) round var(--r,28px) var(--r,28px) 0 0);box-shadow:none}
+#open .say{bottom:9svh;z-index:3;text-align:center;color:#fff}#open .say h2{color:#fff;text-shadow:0 2px 40px #0009}#frame::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(#0000,#0009);opacity:var(--k,0)}
+/* 2 the phone */
+#phone{height:420vh}#phone .pin{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;padding:0 var(--pad);background:var(--paper)}
+.words{position:relative;min-height:15em}.words>div{max-width:12em;font-size:1em}.words h2{font-size:clamp(34px,4.6vw,66px)}.words .lead{margin-top:.8em;max-width:21em}.js .words>div{position:absolute;inset:0;max-width:none;opacity:0}
+.hold{perspective:1500px;justify-self:center}
+.cell{position:relative;width:min(38vh,30vw,340px);aspect-ratio:.49;border-radius:15%/7.4%;background:linear-gradient(100deg,#ff8d80,#d81f2a 9%,#8f0a14 34%,#a50d18 70%,#e3242f 91%,#ff9c8e);padding:2.6%;box-shadow:0 40px 90px #1f232947,0 10px 24px #1f232926;transform:rotateY(var(--y,0deg)) rotateX(var(--z,0deg))}
+.glass{position:relative;width:100%;height:100%;border-radius:13.4%/6.6%;overflow:hidden;background:#000;border:.45vh solid #050506}.glass img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.js .glass img+img{opacity:0}
+.glass::before{content:"";position:absolute;z-index:3;top:2%;left:50%;width:30%;height:3.6%;margin-left:-15%;border-radius:99px;background:#050506}.glass::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(115deg,#fff0 42%,#ffffff2e 50%,#fff0 60%);transform:translateX(var(--g,0%))}
+/* 3 the dots */
+#dots{height:640vh}#stage{position:absolute;inset:0;width:100%;height:100%}#dots .say{bottom:11svh;max-width:36em}#dots .lead,#build .lead,#end .lead{margin-top:.7em}
+@media(min-width:900px){#dots .say{bottom:auto;top:50%;transform:translateY(-50%);max-width:min(36vw,560px)}#dots h2{font-size:clamp(44px,5vw,74px)}}
+@media(min-width:900px){#dots .pin::after{content:"";position:absolute;inset:0 48% 0 0;background:linear-gradient(90deg,#08090be0 45%,#08090b00)}#dots .say{z-index:2}}
+@media(max-width:899px){#dots .pin::after{content:"";position:absolute;inset:52% 0 0;background:linear-gradient(#08090b00,#08090be6 45%)}#dots .say{z-index:2}}
+/* 4 the house rises */
+#build{height:560vh}#reel{position:absolute;inset:0;width:100%;height:100%}#build .pin::after{content:"";position:absolute;inset:0;background:linear-gradient(#08090bf0 16%,#08090ba6 30%,#08090b00 52%)}#build .lead{text-shadow:0 1px 14px #000}#build .say{top:clamp(76px,11svh,120px);text-align:center;z-index:2}#build .lead{margin-inline:auto;max-width:26em}
+/* 5 real and 3D */
+.band{padding:clamp(96px,15vw,200px) var(--pad)}.in{max-width:1240px;margin:auto}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(36px,6vw,100px);align-items:center}.two .lead{margin-top:.9em}
+.pair{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px #1f23292e;--x:50%;touch-action:pan-y;isolation:isolate}.pair img{width:100%;height:auto}.pair img+img{position:absolute;inset:0;height:100%}.pair .r{position:relative;z-index:1;clip-path:inset(0 calc(100% - var(--x)) 0 0)}html:not(.js) .pair .r{clip-path:none}html:not(.js) .pair img{position:static!important}
+.pair i{position:absolute;z-index:2;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#fff;box-shadow:0 0 18px #0007;pointer-events:none}.pair i::after{content:"";position:absolute;top:50%;left:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:#a8325e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/30px no-repeat;box-shadow:0 6px 22px #0005}
+.pair input{position:absolute;z-index:3;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}.pair:has(input:focus-visible){outline:3px solid var(--rasp);outline-offset:4px}.pair b{position:absolute;z-index:2;bottom:18px;padding:6px 14px;border-radius:99px;background:#fffffff0;color:#1f2329;font:600 16px/1.3 var(--sans);transition:opacity .2s}.pair b:first-of-type{left:18px}.pair b:last-of-type{right:18px}
+.more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:clamp(48px,7vw,96px)}.more .pair{border-radius:20px}.more .pair img{aspect-ratio:3/4;object-fit:cover}.more figcaption{margin-top:14px;color:var(--muted);font-size:17px}
+/* the guide */
+.guide{display:inline-flex;align-items:flex-end;gap:8px;margin-top:34px}.guide svg{flex:none;width:72px;height:106px;overflow:visible}.guide .ln{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.guide .hd{fill:var(--card);stroke:var(--ink);stroke-width:2.5}.guide .eye{fill:var(--ink)}.guide .mouth{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round}
+.guide p{position:relative;max-width:min(17rem,58vw);margin-bottom:62px;padding:10px 16px 11px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:600 24px/1.12 var(--hand);box-shadow:0 2px 8px #1f232914}.guide p::after{content:"";position:absolute;left:-6px;bottom:16px;width:10px;height:10px;background:var(--card);border-left:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg)}
+.wv{transform-box:view-box;transform-origin:30px 41px}@media(prefers-reduced-motion:no-preference){.in-view .wv{animation:wag 1.5s ease-in-out .3s 2}.js .guide p{opacity:0;transform:translateY(8px);transition:.5s .5s}.js .in-view p{opacity:1;transform:none}}@keyframes wag{0%,100%{rotate:0deg}25%{rotate:-15deg}75%{rotate:11deg}}
+/* 6 what I remembered */
+#mem{padding-inline:0;overflow:clip}#mem .in{max-width:none;padding:0 max(var(--pad),calc((100vw - 1240px)/2))}.row{display:flex;gap:22px;margin-top:clamp(40px,5vw,72px);padding:0 max(var(--pad),calc((100vw - 1240px)/2)) 30px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 max(var(--pad),calc((100vw - 1240px)/2));scrollbar-width:none}.row::-webkit-scrollbar{display:none}
+.row article{flex:none;width:min(84vw,560px);scroll-snap-align:start;border-radius:28px;overflow:hidden;background:var(--card);box-shadow:0 1px 2px #1f23290d,0 10px 30px #1f232914}.row .txt{padding:26px 28px 32px}.row h3{font-size:30px;line-height:1.15}.row p{margin-top:.5em}.row .pic{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--line)}.row .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.js .turn img{opacity:0;transition:opacity .7s}.js .turn img.on{opacity:1}
+.nav{display:flex;gap:10px;justify-content:flex-end;max-width:1240px;margin:auto;padding:0 var(--pad)}.nav button{display:grid;place-items:center;width:52px;height:52px;border:0;border-radius:50%;background:var(--line);color:var(--ink);cursor:pointer}.nav button:disabled{opacity:.35;cursor:default}.nav svg{width:22px;height:22px}@media(min-width:1240px){.nav{padding:0}}html:not(.js) .nav{display:none}
+/* 7 the old things */
+#old{background:var(--night)}#old .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:clamp(44px,6vw,84px)}#old figure{position:relative;border-radius:28px;overflow:hidden;background:#15171a;aspect-ratio:4/5}#old canvas,#old figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#old figcaption{position:absolute;inset:auto 0 0;padding:70px 24px 22px;background:linear-gradient(#0000,#000c);color:#e8e9ec;font-size:18px;line-height:1.4}#old figcaption b{display:block;color:#fff;font:600 27px/1.2 var(--serif)}
+/* 8 morning to night */
+#end{height:420vh}#end .l{opacity:0}#end .pin::after{content:"";position:absolute;inset:0;background:linear-gradient(#08090ba6,#08090b00 46%);opacity:var(--k,0)}#end .say{top:clamp(80px,12svh,130px);text-align:center;z-index:2}#end h2{color:#fff;text-shadow:0 2px 40px #0008;max-width:13em;margin:auto}
+#film video{display:block;width:min(100%,380px);aspect-ratio:4/5;border-radius:8px;background:#000}
+/* 9 notes, like a post on notes.rr2.dev */
+#notes{max-width:768px;margin:auto;padding:clamp(80px,11vw,130px) 24px 60px;font-size:18px;line-height:1.6}#notes h2{font-size:40px;line-height:1.2;letter-spacing:-.01em}#notes .meta{display:flex;align-items:center;gap:8px;margin:8px 0 0;color:var(--muted);font-size:15px}#notes .tag{padding:1px 8px;border-radius:99px;background:var(--slate-soft);color:var(--slate);font:600 13px/1.6 ui-monospace,Menlo,monospace}#notes hr{height:1px;margin:22px 0 32px;border:0;background:var(--line)}
+#notes h3{margin:40px 0 14px;font-size:28px;line-height:1.3;letter-spacing:-.01em}#notes ul{padding-left:24px}#notes li{margin-top:8px}#notes li::marker{color:var(--muted)}#notes strong{color:var(--ink)}#notes a{color:var(--ink);text-decoration:none;box-shadow:0 1px 0 currentColor}#notes a:hover{box-shadow:0 2px 0 currentColor}#notes footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:16px}
+@media(max-width:899px){body{font-size:18px}#phone .pin{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:0;padding-top:max(82px,11svh);justify-items:center}.words{min-height:12.2em;width:100%;text-align:center}.words .lead{margin-inline:auto}.hold{align-self:start}.cell{width:min(25.5svh,56vw)}.two{grid-template-columns:1fr}.more{display:flex;margin-inline:calc(var(--pad)*-1);padding:0 var(--pad) 20px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}.more figure{flex:none;width:68vw;scroll-snap-align:center}#old .grid{grid-template-columns:1fr}#old figure{aspect-ratio:1}.js #frame{--s:7%}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html:not(.js) .scene{height:auto!important}html:not(.js) .pin{position:relative;height:auto;min-height:60vh;padding:64px var(--pad)}html:not(.js) :is(.say,#open .t){position:relative;inset:auto;margin:32px 0}html:not(.js) :is(#stage,#reel){display:none}html:not(.js) #frame{position:relative;inset:auto}html:not(.js) #frame img{position:static}html:not(.js) .glass img+img{display:none}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<a id="skip" href="#notes">Skip to notes</a>
+<main>
+<header class="scene" id="open"><div class="pin">
+  <div class="t"><h1>Our ancestral house no longer exists</h1></div>
+  <div id="frame"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/skyt00.webp"><img class="fill" src="img/skyw00.webp" alt="The house in the morning, in 3D: white walls, a red tiled roof, palms, and a well in the yard"></picture></div>
+  <div class="say move"><h2>I wanted my family to see it once more</h2></div>
+</div></header>
+
+<section class="scene" id="phone" aria-label="The phone video"><div class="pin">
+  <div class="words">
+    <div><h2>I filmed it on my phone before we moved out</h2><p class="lead">1 minute 42 seconds, walking from room to room.</p></div>
+    <div><h2>The rooms were nearly empty</h2><p class="lead">The furniture had mostly gone. Curtains, a clock and a cap on a door were still there.</p></div>
+    <div><h2>It’s what I started with</h2><p class="lead">No LiDAR scan. No measurements.</p></div>
+  </div>
+  <div class="hold"><div class="cell"><div class="glass">
+    <img src="img/room-real.webp" alt="Real pictures from the video: a bare room with a wash basin, a sofa against a blue wall, a clock, and a cap on a door"><img src="img/video-6.webp" alt=""><img src="img/video-39.webp" alt=""><img src="img/video-51.webp" alt=""><img src="img/video-72.webp" alt="">
+  </div></div></div>
+</div></section>
+
+<section class="scene dark" id="dots" aria-label="The dots"><div class="pin">
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div class="say move"><h2>The AI looked for the same spots</h2><p class="lead">It took 814 pictures from the video. In each one it looked for things it had seen before: a mark on the wall, the corner of a door.</p></div>
+  <div class="say move"><h2>Dot by dot, a room appeared</h2><p class="lead">Every gold dot is a real spot from my video. As you scroll, you walk the way I walked.</p></div>
+  <div class="say move"><h2>A door gave us the size</h2><p class="lead">Dots show the shape of a room, not how big it is. So we used the size of an average door, about 2 metres high.</p></div>
+</div></section>
+
+<section class="scene dark" id="build" aria-label="The house rises"><div class="pin">
+  <canvas id="reel" role="img" aria-label="The floor plan turns into walls, and the walls into the finished house"></canvas>
+  <div class="say move"><h2>The dots became a plan</h2></div>
+  <div class="say move"><h2>The plan became a house</h2><p class="lead">The first version was ready in less than two hours.</p></div>
+  <div class="say move"><h2>And the roof went back on</h2><p class="lead">Twelve rooms, an attic, a well and a yard.</p></div>
+</div></section>
+
+<section class="band" id="real"><div class="in">
+  <div class="two">
+    <div><h2>The real room, and the 3D one</h2><p class="lead">Drag the line across. Both are seen from the same spot.</p>
+      <div class="guide"><svg viewBox="0 0 60 88" aria-hidden="true"><path class="ln" d="M30 41 L22 52 L20 61"/><path class="ln" d="M30 36 L30 63 M30 63 L26 75 L24 86 M30 63 L34 75 L36 86"/><circle class="hd" cx="30" cy="23" r="13"/><circle class="eye" cx="25.5" cy="22" r="1.6"/><circle class="eye" cx="34.5" cy="22" r="1.6"/><path class="mouth" d="M25.5 27 Q30 30.5 34.5 27"/><g class="wv"><path class="ln" d="M30 41 L43 40 L52 31"/></g></svg><p>The blurry side is my video!</p></div></div>
+    <div class="pair" data-name="the dining room"><img class="r" src="img/room-real.webp" width="1080" height="1350" loading="lazy" alt="The bare dining room in the video. The pictures on the wall are covered."><img src="img/room-3d.webp" width="1080" height="1350" loading="lazy" alt="The same corner in 3D"><b>Video</b><b>3D</b></div>
+  </div>
+  <div class="more">
+    <figure><div class="pair" data-name="the dressing table"><img class="r" src="img/dress-then.webp" width="960" height="1280" loading="lazy" alt="A photo of a wooden dressing table with carved swans"><img src="img/dress-now.webp" width="960" height="1280" loading="lazy" alt="The dressing table in 3D"><b>Photo</b><b>3D</b></div><figcaption>The dressing table, with its carved swans</figcaption></figure>
+    <figure><div class="pair" data-name="the well"><img class="r" src="img/well-then.webp" width="900" height="1362" loading="lazy" alt="A photo of the well in the yard. The house next door is hidden."><img src="img/well-now.webp" width="846" height="1280" loading="lazy" alt="The well in 3D"><b>Photo</b><b>3D</b></div><figcaption>The well, down to the brick on its lid</figcaption></figure>
+    <figure><div class="pair" data-name="the sewing machine"><img class="r" src="img/sew-then.webp" width="960" height="1280" loading="lazy" alt="A photo of an old black sewing machine. The labels are hidden."><img src="img/sew-now.webp" width="960" height="1280" loading="lazy" alt="The sewing machine in 3D"><b>Photo</b><b>3D</b></div><figcaption>The sewing machine, and the scissors</figcaption></figure>
+    <figure><div class="pair" data-name="the star"><img class="r" src="img/star-then.webp" width="960" height="1280" loading="lazy" alt="A photo of the house at night with a glowing star. The name board and the house next door are hidden."><img src="img/star-now.webp" width="960" height="1280" loading="lazy" alt="The star in 3D"><b>Photo</b><b>3D</b></div><figcaption>The star we hung up at Christmas</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band" id="mem"><div class="in"><h2>When it was wrong, I told it</h2><p class="lead" style="margin-top:.8em">Some rooms came from photos. Others came from what I remembered.</p></div>
+  <div class="row" tabindex="0" role="group" aria-label="What I corrected">
+    <article><div class="pic turn"><img class="on" src="img/hall-v7.webp" loading="lazy" alt="The hall with sofas made of boxes"><img src="img/hall-v11.webp" loading="lazy" alt="The hall with puffy sofas"><img src="img/hall-v17.webp" loading="lazy" alt="The hall as we lived in it"></div><div class="txt"><h3>“It’s still balloon like”</h3><p>The first sofas were boxes. The next ones looked like balloons. It took a few tries to get our hall back.</p></div></article>
+    <article><div class="pic turn"><img class="on" src="img/wall-v19.webp" loading="lazy" alt="Every frame on the wall holds the same drawing"><img src="img/wall-v23.webp" loading="lazy" alt="Each frame has its own old-style portrait"></div><div class="txt"><h3>The creepy wall</h3><p>Every picture frame had the same drawing in it. Now each one has its own portrait. The faces are invented.</p></div></article>
+    <article><div class="pic"><img src="img/ladder.webp" loading="lazy" style="object-position:50% 40%" alt="A tall ladder up to the attic"></div><div class="txt"><h3>The hidden ladder</h3><p>I remembered a ladder in the granary. The AI looked again, and there it was: in the video for less than a second, half behind a door.</p></div></article>
+    <article><div class="pic"><img src="img/attic-after.webp" loading="lazy" alt="The attic with rafters, planks and old vessels"></div><div class="txt"><h3>A whole attic</h3><p>The AI thought every room had a sloping roof. I told it most ceilings were flat, with an attic above, where the big cooking vessels were kept.</p></div></article>
+  </div>
+  <div class="nav"><button type="button" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</section>
+
+<section class="band dark" id="old"><div class="in"><h2>Even the old things work again</h2><p class="lead" style="margin-top:.8em">In the 3D house you tap them, and they move, with their sounds.</p>
+  <div class="grid">
+    <figure data-loop="sew"><img src="img/sew-0.webp" loading="lazy" alt="The sewing machine by the window"><figcaption><b>The sewing machine</b>The wheel turns and the needle goes up and down.</figcaption></figure>
+    <figure data-loop="ural"><img src="img/ural-0.webp" loading="lazy" alt="A stone mortar with a long wooden pestle"><figcaption><b>The ural</b>The AI built a stone jar. I remembered the long stick that pounds the rice.</figcaption></figure>
+    <figure data-loop="grind"><img src="img/grind-0.webp" loading="lazy" alt="A round grinding stone"><figcaption><b>The aattukallu</b>The grinding stone for batter, behind the kitchen.</figcaption></figure>
+  </div></div></section>
+
+<section class="scene dark" id="end" aria-label="Morning to night"><div class="pin">
+  <picture><source media="(max-aspect-ratio:4/5)" srcset="img/skyt00.webp"><img class="fill" src="img/skyw00.webp" loading="lazy" alt="The house in the morning, then at sunset, then at night with oil lamps along the front"></picture>
+  <picture><source media="(max-aspect-ratio:4/5)" srcset="img/skyt01.webp"><img class="fill l" src="img/skyw01.webp" loading="lazy" alt=""></picture>
+  <picture><source media="(max-aspect-ratio:4/5)" srcset="img/skyt02.webp"><img class="fill l" src="img/skyw02.webp" loading="lazy" alt=""></picture>
+  <div class="say move"><h2>Now they can walk through it any time they miss it</h2></div>
+</div></section>
+
+<article id="notes" tabindex="-1"><h2>Notes</h2><p class="meta">December 24, 2026 <span class="tag">worklog</span></p><hr>
+  <p><strong>TL;DR:</strong> Our ancestral house was demolished. I rebuilt it in 3D from an old phone video, some photos and what I remembered.</p>
+  <h3>How it came together</h3>
+  <ul><li>I filmed it on my phone before we moved out. My iPhone 13 mini had no LiDAR sensor, so there was no scan.</li><li>Claude took 814 pictures from the video and looked for the same spots in each. White walls, blur and curtains broke the walk into 17 pieces. The best one had 24,739 dots. About half of them are drawn on this page.</li><li>There were no measurements, so an average door gave the size. Sizes are within about 10%.</li><li>The first version I could walk through was ready in less than two hours. Furniture, corrections and details took longer.</li></ul>
+  <h3>What I corrected</h3>
+  <ul><li>Shutters that were really wall cupboards, ceilings that should have been flat, and sofas that looked like balloons.</li><li>The fridge, the writing desk and the ladder were in the wrong places.</li></ul>
+  <h3>What works</h3>
+  <ul><li>Doors, lights, the gate, the fan, the stove, the sewing machine, the ural and the aattukallu.</li></ul>
+  <h3>Stack</h3>
+  <ul><li>Three.js with no build step, on Cloudflare. The site is private, for family.</li><li>pycolmap for the camera tracking.</li><li>The film was made in HyperFrames, with music and sounds generated in code.</li><li>I used Claude Opus 5.6. I’d tried a month earlier with Opus 5.5, but it struggled.</li></ul>
+  <h3>The film</h3>
+  <div id="film"><video controls playsinline preload="none" poster="img/poster.webp" src="film.mp4" aria-label="The film, 1 minute 34 seconds"></video></div>
+  <h3>Next</h3>
+  <ul><li>The other half of the kitchen, once I find a photo.</li></ul>
+  <h3>Earlier</h3>
+  <ul><li><a href="https://notes.rr2.dev/worklog/rooms-ive-lived-in/" target="_blank" rel="noopener">Rooms I’ve lived in</a>, where I said I’d do this next.</li><li><a href="https://notes.rr2.dev/worklog/rooms-the-view-outside/" target="_blank" rel="noopener">Rooms: the view outside</a></li></ul>
+  <footer>Names, faces and neighbouring houses are hidden in the real pictures. Photos with people in them are not shown. <a href="#open">Back to the top</a></footer>
+</article>
+</main>
+
+<script src="story.js"></script>
+</body>
+</html>
