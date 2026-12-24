@@ -27,11 +27,11 @@ by Arnav Gupta.
 
 `.github/scripts/update-listings.py` (run by the `update-listings` Action on every push that touches an entry or the design) rewrites:
 
-- every entry page, between its `<!-- nr:head:… -->`, `<!-- nr:top:… -->` and `<!-- nr:bottom:… -->` markers: the inlined design, the site header, the title block (title, description, date, reading time, section), the "Recently on notes" cards, the guide and the footer. The entry's own content between the markers is never touched;
+- every entry page, between its `<!-- nr:head:… -->`, `<!-- nr:top:… -->` and `<!-- nr:bottom:… -->` markers: the inlined design, the site header, the title block (title, description, date, reading time, section), the "Recently on notes" cards, the guide and the footer. The entry's own content between the markers is never touched. A page with `<meta name="nr-layout" content="full">` keeps its own full-width layout: it is listed, but its file is not rewritten;
 - the `research/`, `learning/` and `worklog/` section pages, whole;
 - the homepage's Recent posts carousel and month-by-month archive (between `<!-- nr:home:… -->`), plus its head, header and footer;
 - the header and footer of `404.html`;
-- `sitemap.xml`: the homepage, non-empty section pages and every entry (never `unlisted/`). `<lastmod>` is each entry's `<meta name="date">`, i.e. its publish date, not its last edit.
+- `sitemap.xml`: the homepage, non-empty section pages and every entry (never `unlisted/` or a page marked `noindex`). `<lastmod>` is each entry's `<meta name="date">`, i.e. its publish date, not its last edit.
 
 Don't hand-edit inside those markers. To regenerate locally: `python3 .github/scripts/update-listings.py`. Running it twice changes nothing.
 
