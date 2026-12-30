@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QQWNZ1TJ4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QQWNZ1TJ4');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A GitHub profile made of old TVs — notes.rr2.dev</title>
+<meta name="description" content="I redesigned my GitHub profile README as a pile of old TVs, each one playing a launch video of something I built.">
+<meta name="date" content="2026-12-30">
+<style>
+  html { background: #fff; color: #111; }
+  body { max-width: 38rem; margin: 4rem auto; padding: 0 1.25rem;
+         font: 1rem/1.6 Georgia, 'Times New Roman', serif; }
+  h2 { font-size: 1.1rem; font-weight: normal; margin: 1.5rem 0 0.5rem; }
+  a { color: #111; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: 0.4rem; }
+  video.launch-video, .nr-content video.launch-video { display: block; width: 100%; margin: 1.5rem auto; aspect-ratio: 16 / 9; height: auto; border: 1px solid #111; background: #111; }
+</style>
+</head>
+
+<body>
+<p>My GitHub profile had no README. Now it's a pile of old TVs, and each one plays a launch video of something I built. Tap a TV and it opens the worklog post for that project. See it at <a href="https://github.com/r-r-2">github.com/r-r-2</a>.</p>
+
+<video class="launch-video" controls playsinline preload="metadata" poster="poster.jpg">
+  <source src="github-profile-launch.mp4" type="video/mp4">
+</video>
+
+<h2>How it works</h2>
+<ul>
+  <li>A GitHub README can't run code or play video, so each TV is a short looping GIF.</li>
+  <li>Each TV is its own image and link. Each row of TVs is a line of images that sits on the row below.</li>
+  <li>The links to my sites carry a UTM tag, so I can see visits from GitHub in analytics.</li>
+</ul>
+
+<h2>Stack</h2>
+<ul>
+  <li>Python, Pillow and ffmpeg for the TV GIFs, cut from my existing launch videos.</li>
+  <li>The launch video is made in code with HyperFrames.</li>
+</ul>
+
+<h2>Links</h2>
+<ul>
+  <li>Profile: <a href="https://github.com/r-r-2">github.com/r-r-2</a></li>
+  <li>Inspiration: <a href="https://www.youtube.com/shorts/6ckQsDbYYsY">YAANALOG at 1981 Soul &amp; Sold Mall, Bangkok</a></li>
+  <li>Music: <a href="https://pixabay.com/music/synthwave-80s-retro-wave-inspirational-643443/">"80s Retro Wave Inspirational" by berrydeep</a>, from Pixabay</li>
+</ul>
+</body>
+</html>
